@@ -1,0 +1,11 @@
+# felixkoch71 local ignores (562f9b)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.coverage
