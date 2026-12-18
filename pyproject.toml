@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano-metric-collector"
+version = "0.5.9"
+description = "Lightweight Python CLI utility (562f9b) for metric collector with clean stdout formatting."
+authors = [{ name = "felixkoch71" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+metric-collector = "metric_collector.cli:main"
